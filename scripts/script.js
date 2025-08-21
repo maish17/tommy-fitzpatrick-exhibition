@@ -4,10 +4,10 @@ const boxHOriginalHeight = boxH.offsetHeight;
 const boxHOriginalWidth = boxH.offsetWidth;
 
 // Define background images for each stage (expansion and contraction)
-const hBackgroundImage = "url('https://wallpapercave.com/wp/wp4854984.jpg')";
-const oBackgroundImage = "url('https://wallpapercave.com/wp/wp14858120.webp')";
-const mBackgroundImage = "url('https://wallpapercave.com/wp/wp11568218.png')";
-const eBackgroundImage = "url('https://wallpapercave.com/wp/wp11361322.jpg')";
+const hBackgroundImage = "url('./images/h.webp')";
+const oBackgroundImage = "url('./images/o.webp')";
+const mBackgroundImage = "url('./images/m.png')";
+const eBackgroundImage = "url('./images/e.jpg')";
 
 // Set stage heights (each stage is a multiple of window.innerHeight)
 const stageHeights = Array.from(
