@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  background-color: black;
+  height: 1900vh; /* Five viewports for scrolling */
+  overflow-x: hidden;
+}
+
+#container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+}
+
+.box {
+  width: 20vw;
+  height: 60vh;
+  margin: 10px;
+}
+
+#H {
+  background-image: url("https://wallpapercave.com/wp/wp4854984.jpg");
+  background-size: cover;
+  background-position: center center;
+  clip-path: polygon(
+    0% 0%,
+    30% 0%,
+    30% 40%,
+    70% 40%,
+    70% 0%,
+    100% 0%,
+    100% 100%,
+    70% 100%,
+    70% 60%,
+    30% 60%,
+    30% 100%,
+    0% 100%
+  );
+}
+
+.cutout {
+  position: absolute;
+  background-color: black;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.1s ease;
+  width: 0px;
+  height: 0px;
+}
